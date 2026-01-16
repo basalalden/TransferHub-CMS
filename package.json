@@ -1,0 +1,24 @@
+{
+  "name": "transferhub-cms",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "sanity dev",
+    "start": "sanity start",
+    "build": "sanity build",
+    "deploy": "sanity deploy"
+  },
+  "dependencies": {
+    "@sanity/image-url": "^2.0.2",
+    "@sanity/vision": "^5.4.0",
+    "next-sanity": "^12.0.12",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sanity": "^5.4.0",
+    "styled-components": "^6.1.15"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "typescript": "^5.7.3"
+  }
+}
